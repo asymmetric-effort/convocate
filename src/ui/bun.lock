@@ -5,14 +5,14 @@
     "": {
       "name": "convocate-ui",
       "dependencies": {
-        "@asymmetric-effort/nogginlessdom": "^0.0.27",
-        "@asymmetric-effort/specifyjs": "^0.3.8",
+        "@asymmetric-effort/nogginlessdom": "^0.0.44",
+        "@asymmetric-effort/specifyjs": "^1.0.0",
       },
     },
   },
   "packages": {
-    "@asymmetric-effort/nogginlessdom": ["@asymmetric-effort/nogginlessdom@0.0.27", "", {}, "sha512-CLKqwQbS4UbQieT1C4k6YlgGhweXiuAya2FIqOdNyBMg5w/F920I83kYk0cLN+e3ifoLSyfnob2iSaJPnfe2dw=="],
+    "@asymmetric-effort/nogginlessdom": ["@asymmetric-effort/nogginlessdom@0.0.44", "", { "bin": { "nogginlessdom": "build/cli.js" } }, "sha512-11B1SZCEvJPxfIA9XViOorse9xM84n9hKWoJGTwVEwu+iyiQ/DDbVLuVnv171e6uy5u7N8GL9rk/+nAjK1bKiQ=="],
 
-    "@asymmetric-effort/specifyjs": ["@asymmetric-effort/specifyjs@0.3.8", "", {}, "sha512-iylvGhgQLQxGCIslfE0NsbMoUJ1JwwcymAe5Ii+Yki0dq6OyQIbwTVBSc5fHpdk8+27fakidhGhxOMJj3tRAWQ=="],
+    "@asymmetric-effort/specifyjs": ["@asymmetric-effort/specifyjs@1.4.8", "", {}, "sha512-ifCutZmNyVSLQn6opf5E8YwvGfX9mkVsO7fJq/FPCv1K/05CCCIqAzRrVblShypmAJ0F2tMt/bbUeW5zx85Keg=="],
   }
 }
